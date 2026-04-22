@@ -1,0 +1,15 @@
+{
+  "name": "classic-control",
+  "version": "0.1.0",
+  "description": "MCP server giving Claude Code control of Mac OS 9 via the Classic Control helper",
+  "bin": {
+    "classic-control": "./index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "sharp": "^0.33.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
